@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+*.sqlite
+*.sqlite-*
+exhibit/
+preregistration.html
+test_demo_report.html
+demo/terms-report.html
+findings.json
+hospital.csv
+databom.json
+*.factpack.zip
+demo_report.txt
+.write_probe
